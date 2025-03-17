@@ -14,18 +14,18 @@ Bu wiki, aşağıdaki amaçlar için hazırlanmıştır:
 
 ## 📚 Kapsanan Konular
 ### **Veri Bilimi: Temellerden İleri Düzeye**
-**Önsöz:**
-**Bölüm 1: Veri Bilimine Giriş**
-**Bölüm 2: Python ile Veri Bilimi**  
-**Bölüm 3: Veri Toplama ve Ön İşleme**
-**Bölüm 4: Veri Analizi ve Görselleştirme**
-**Bölüm 5: İstatistiksel ve Matematiksel Temeller**
-**Bölüm 6: Makine Öğrenmesi Temelleri**
-**Bölüm 7: Zaman Serisi Analizi**
-**Bölüm 8: Derin Öğrenmeye Giriş**
-**Bölüm 9: Büyük Veri ve Veri Mühendisliği** 
-**Bölüm 10: Veri Biliminde Etik ve Gerçek Hayat Uygulamaları** 
-**Bölüm 11: Veri Bilimi Kariyeri ve Proje Yönetimi**
+- **Önsöz:**
+- **Bölüm 1: Veri Bilimine Giriş**
+- **Bölüm 2: Python ile Veri Bilimi**  
+- **Bölüm 3: Veri Toplama ve Ön İşleme**
+- **Bölüm 4: Veri Analizi ve Görselleştirme**
+- **Bölüm 5: İstatistiksel ve Matematiksel Temeller**
+- **Bölüm 6: Makine Öğrenmesi Temelleri**
+- **Bölüm 7: Zaman Serisi Analizi**
+- **Bölüm 8: Derin Öğrenmeye Giriş**
+- **Bölüm 9: Büyük Veri ve Veri Mühendisliği** 
+- **Bölüm 10: Veri Biliminde Etik ve Gerçek Hayat Uygulamaları** 
+- **Bölüm 11: Veri Bilimi Kariyeri ve Proje Yönetimi**
 
 ---
 
