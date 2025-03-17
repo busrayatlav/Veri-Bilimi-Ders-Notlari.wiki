@@ -368,7 +368,11 @@ Bunu bir örnekle açıklayalım.
 
 Örnek : İlaçla tedavi edilen 7 hastanın ve ameliyatla tedavi edilen 9 hastanın iyileşme süreleri aşağıda gün olarak verilmiştir. İyileşme süresi bakımından ilaçla tedavi edilenler mi yoksa ameliyatla tedavi edilenler mi daha homojendir?
 
-![image](https://github.com/user-attachments/assets/a7d0a8d9-dfa2-477b-84d6-3deb8e6f4001)
+| İlaçla (xi):       | 10 | 20 | 22 | 34 | 18 | 22 | 34 |    |
+|---------------------|----|----|----|----|----|----|----|----|
+| Ameliyatla (yi):   | 30 | 40 | 50 | 52 | 40 | 52 | 48 | 34 | 32 |
+
+
 
 Çözüm : 
 
@@ -520,7 +524,11 @@ A sınıfının ortalaması 60, B sınıfının ortalaması 80 ise arada fark ol
 
 ### Tablo 1: Kullanılan Test Teknikleri
 
-![image](https://github.com/user-attachments/assets/f49818d7-f8a4-4b3b-ad0b-5926d325fd80)
+| Test          | Tanım                                              | Kullanım Alanı         |
+|-----------------|---------------------------------------------------|------------------------|
+| **T-Testi**  | İki grup arasındaki ortalama farklarını karşılaştırır.   | Reklam Dönüşüm Oranları  |
+| **ANOVA** | Üç veya daha fazla grup arasındaki farkları analiz eder. | Tıbbi Araştırmalar   |
+| **Mann-Whitney U Test**  | İki bağımsız grup için medyan farklarını inceler.   | Küçük veri setlerinde analiz.  |
 
 ## 5.5.1.2.2. Örnek Python Kodu
 
@@ -634,7 +642,11 @@ Bir bağımsız değişken ile bir bağımlı değişken arasındaki ilişkiyi m
 
 ### Tablo 2 : Yöntem ve Model Kullanımı 
 
-![image](https://github.com/user-attachments/assets/99e2adf9-09fc-4a98-8abf-d723f1e96a72)
+| Kavram           | Tanım                                              | Kullanım Alanı         |
+|-----------------|---------------------------------------------------|------------------------|
+| **OLS Yöntemi**  | En küçük kareler yöntemiyle hata minimizasyonu.   | Finansal tahminleme    |
+| **Doğrusal Model** | Bağımsız ve bağımlı değişken arasındaki ilişkiyi açıklar. | Konut fiyat tahmini    |
+
 
 Hataların karelerinin toplamını minimize eder. Model Varsayımları ve Diagnostik Testler
 
@@ -779,7 +791,10 @@ ROC Eğrisi ve AUC Değerlendirmesi:
 
 Lojistik regresyon, sınıflandırma problemlerinde kullanılır.
 
-![image](https://github.com/user-attachments/assets/212d99a1-7e5c-4912-9e71-546b5b097b4d)
+| **Kavram**  | **Tanım**   | Kullanım Alanı   |
+|-------------|-------------|------------------|
+| **Odds Oranı** |Olayın olasılığı hesaplanır.  | Müşteri terk analizi.|
+| **ROC Eğrisi** |Model başarısını ölçer.  | Hastalık teşhisi.|
 
 ## 5.6.9.2. Lojistik Regresyonun Python Kodu İle Hesaplanması
 
