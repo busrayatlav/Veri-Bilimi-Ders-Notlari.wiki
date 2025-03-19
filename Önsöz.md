@@ -46,7 +46,7 @@ Kitabın içeriği şu dört ana başlık altında toplanmıştır:
 - Model dağıtımı ve ölçeklenebilirlik  
 - Veri biliminde kariyer yolları ve iş görüşmesine hazırlık  
 
-**Bu kitabı en iyi şekilde kullanabilmek için, yalnızca okumakla kalmayıp aynı zamanda kodları çalıştırarak ve pratik yaparak öğrenme sürecini desteklemenizi öneririz. Özellikle keşifsel veri analizi, makine öğrenmesi algoritmaları ve model değerlendirme süreçleri, deneyerek öğrenilmesi gereken konular arasındadır.  
+Bu kitabı en iyi şekilde kullanabilmek için, yalnızca okumakla kalmayıp aynı zamanda kodları çalıştırarak ve pratik yaparak öğrenme sürecini desteklemenizi öneririz. Özellikle keşifsel veri analizi, makine öğrenmesi algoritmaları ve model değerlendirme süreçleri, deneyerek öğrenilmesi gereken konular arasındadır.  
 
 ***
 
