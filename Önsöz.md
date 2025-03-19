@@ -1,6 +1,6 @@
 Veri, içinde yaşadığımız çağın en güçlü ve en dönüştürücü unsurlarından biri haline gelmiştir. Finans, sağlık, mühendislik, şehircilik, pazarlama, ulaşım ve birçok endüstride veri bilimi, karar alma süreçlerini iyileştiren ve inovasyonu tetikleyen en önemli araçlardan biri olarak kabul edilmektedir. Gelişen teknolojiyle birlikte büyük veri, yapay zeka ve makine öğrenmesi gibi kavramlar giderek daha fazla gündemimize girmekte ve organizasyonların, bireylerin ve toplumların nasıl çalıştığını temelden değiştirmektedir.  
 
-Günümüzde bilgiye erişim her zamankinden daha kolaydır; ancak bu bilgiyi anlamlandırmak, analiz etmek ve faydalı hale getirmek için veri bilimini etkili bir şekilde kullanabilmek büyük bir yetkinlik gerektirir. **Bu kitap, veri bilimi alanında kendini geliştirmek isteyen herkes için bir rehber niteliğinde hazırlanmıştır.** Teorik bilgilerle desteklenmiş, uygulamalı örnekler ve gerçek dünya senaryolarıyla zenginleştirilmiş bir yapı sunarak, okuyucunun veri bilimi alanındaki yetkinliklerini artırmasını hedeflemektedir.  
+Günümüzde bilgiye erişim her zamankinden daha kolaydır; ancak bu bilgiyi anlamlandırmak, analiz etmek ve faydalı hale getirmek için veri bilimini etkili bir şekilde kullanabilmek büyük bir yetkinlik gerektirir. Bu kitap, veri bilimi alanında kendini geliştirmek isteyen herkes için bir rehber niteliğinde hazırlanmıştır. Teorik bilgilerle desteklenmiş, uygulamalı örnekler ve gerçek dünya senaryolarıyla zenginleştirilmiş bir yapı sunarak, okuyucunun veri bilimi alanındaki yetkinliklerini artırmasını hedeflemektedir.  
 
 ***
 
@@ -22,7 +22,7 @@ Kitabın en büyük hedeflerinden biri, **veri bilimini herkes için erişilebil
 
 ## **Kitap Nasıl Kullanılmalı?**  
 
-Bu kitap, **hem teorik hem de uygulamalı bir yaklaşım benimseyerek** veri bilimi öğrenme sürecini kolaylaştıracak şekilde tasarlanmıştır. Konular, sistematik olarak sıralanmış ve her bölümde hem kavramsal bilgiler hem de uygulamalı kod örnekleri sunulmuştur.  
+Bu kitap, hem teorik hem de uygulamalı bir yaklaşım benimseyerek veri bilimi öğrenme sürecini kolaylaştıracak şekilde tasarlanmıştır. Konular, sistematik olarak sıralanmış ve her bölümde hem kavramsal bilgiler hem de uygulamalı kod örnekleri sunulmuştur.  
 
 Kitabın içeriği şu dört ana başlık altında toplanmıştır:  
 
@@ -46,16 +46,17 @@ Kitabın içeriği şu dört ana başlık altında toplanmıştır:
 - Model dağıtımı ve ölçeklenebilirlik  
 - Veri biliminde kariyer yolları ve iş görüşmesine hazırlık  
 
-**Bu kitabı en iyi şekilde kullanabilmek için, yalnızca okumakla kalmayıp aynı zamanda kodları çalıştırarak ve pratik yaparak öğrenme sürecini desteklemenizi öneririz.** Özellikle keşifsel veri analizi, makine öğrenmesi algoritmaları ve model değerlendirme süreçleri, deneyerek öğrenilmesi gereken konular arasındadır.  
+**Bu kitabı en iyi şekilde kullanabilmek için, yalnızca okumakla kalmayıp aynı zamanda kodları çalıştırarak ve pratik yaparak öğrenme sürecini desteklemenizi öneririz. Özellikle keşifsel veri analizi, makine öğrenmesi algoritmaları ve model değerlendirme süreçleri, deneyerek öğrenilmesi gereken konular arasındadır.  
 
 ***
 
-Kitaptaki tüm örnekler, **Jupyter Notebook veya Google Colab gibi araçlar kullanılarak çalıştırılabilir**. Ayrıca, GitHub üzerinden kitapta geçen kodları inceleyerek projeler üzerinde çalışabilirsiniz.  
+Kitaptaki tüm örnekler, Jupyter Notebook veya Google Colab gibi araçlar kullanılarak çalıştırılabilir. Ayrıca, GitHub üzerinden kitapta geçen kodları inceleyerek projeler üzerinde çalışabilirsiniz.  
 
-Veri bilimi, yalnızca veri analizi yapmaktan ibaret değildir; **problemleri doğru tanımlamak, doğru sorular sormak ve karmaşık verileri anlamlandırmak üzerine kuruludur**. Bu nedenle, başarılı bir veri bilimci olmak için **hem teknik bilgiye, hem de analitik düşünme becerisine sahip olmak gereklidir**.  
+Veri bilimi, yalnızca veri analizi yapmaktan ibaret değildir; problemleri doğru tanımlamak, doğru sorular sormak ve karmaşık verileri anlamlandırmak üzerine kuruludur. Bu nedenle, başarılı bir veri bilimci olmak için hem teknik bilgiye, hem de analitik düşünme becerisine sahip olmak gereklidir.  
 
-Bu kitap, veri bilimi yolculuğunuzda size **sağlam bir temel oluşturmayı, pratik bilgilerle desteklemeyi ve kariyerinizi şekillendirmenize yardımcı olmayı** amaçlamaktadır. Ancak unutulmamalıdır ki **veri bilimi sürekli evrilen bir alandır** ve öğrenme süreci hiçbir zaman tamamlanmaz. **Bu yüzden sürekli olarak pratik yapmaya, yeni teknolojileri keşfetmeye ve öğrenmeye devam etmelisiniz.**  
+Bu kitap, veri bilimi yolculuğunuzda size sağlam bir temel oluşturmayı, pratik bilgilerle desteklemeyi ve kariyerinizi şekillendirmenize yardımcı olmayı amaçlamaktadır. Ancak unutulmamalıdır ki veri bilimi sürekli evrilen bir alandır ve öğrenme süreci hiçbir zaman tamamlanmaz. Bu yüzden sürekli olarak pratik yapmaya, yeni teknolojileri keşfetmeye ve öğrenmeye devam etmelisiniz.  
 
 Umarız ki bu kitap, veri bilimi yolculuğunuzda size ilham verir ve güçlü bir başlangıç yapmanızı sağlar.  
 
-**Verimli okumalar dileriz!** 
+
+Verimli okumalar dileriz!
