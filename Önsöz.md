@@ -47,6 +47,9 @@ Kitabın içeriği şu dört ana başlık altında toplanmıştır:
 **Bu kitabı en iyi şekilde kullanabilmek için, yalnızca okumakla kalmayıp aynı zamanda kodları çalıştırarak ve pratik yaparak öğrenme sürecini desteklemenizi öneririz.** Özellikle keşifsel veri analizi, makine öğrenmesi algoritmaları ve model değerlendirme süreçleri, deneyerek öğrenilmesi gereken konular arasındadır.  
 
 
+***
+
+
 Kitaptaki tüm örnekler, **Jupyter Notebook veya Google Colab gibi araçlar kullanılarak çalıştırılabilir**. Ayrıca, GitHub üzerinden kitapta geçen kodları inceleyerek projeler üzerinde çalışabilirsiniz.  
 
 Veri bilimi, yalnızca veri analizi yapmaktan ibaret değildir; **problemleri doğru tanımlamak, doğru sorular sormak ve karmaşık verileri anlamlandırmak üzerine kuruludur**. Bu nedenle, başarılı bir veri bilimci olmak için **hem teknik bilgiye, hem de analitik düşünme becerisine sahip olmak gereklidir**.  
