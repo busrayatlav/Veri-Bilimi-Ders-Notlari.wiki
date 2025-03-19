@@ -2,6 +2,7 @@ Veri, içinde yaşadığımız çağın en güçlü ve en dönüştürücü unsu
 
 Günümüzde bilgiye erişim her zamankinden daha kolaydır; ancak bu bilgiyi anlamlandırmak, analiz etmek ve faydalı hale getirmek için veri bilimini etkili bir şekilde kullanabilmek büyük bir yetkinlik gerektirir. **Bu kitap, veri bilimi alanında kendini geliştirmek isteyen herkes için bir rehber niteliğinde hazırlanmıştır.** Teorik bilgilerle desteklenmiş, uygulamalı örnekler ve gerçek dünya senaryolarıyla zenginleştirilmiş bir yapı sunarak, okuyucunun veri bilimi alanındaki yetkinliklerini artırmasını hedeflemektedir.  
 
+***
 
 ## **Kitabın Amacı ve Hedef Kitlesi**  
 
@@ -17,6 +18,7 @@ Kitap, aşağıdaki gruplar için kapsamlı bir kaynak sunmaktadır:
 
 Kitabın en büyük hedeflerinden biri, **veri bilimini herkes için erişilebilir kılmaktır**. Bu nedenle, teorik bilgilerin yanı sıra pratik uygulamalar ve gerçek dünya senaryolarına da yer ayrılmıştır.  
 
+***
 
 ## **Kitap Nasıl Kullanılmalı?**  
 
@@ -46,9 +48,7 @@ Kitabın içeriği şu dört ana başlık altında toplanmıştır:
 
 **Bu kitabı en iyi şekilde kullanabilmek için, yalnızca okumakla kalmayıp aynı zamanda kodları çalıştırarak ve pratik yaparak öğrenme sürecini desteklemenizi öneririz.** Özellikle keşifsel veri analizi, makine öğrenmesi algoritmaları ve model değerlendirme süreçleri, deneyerek öğrenilmesi gereken konular arasındadır.  
 
-
 ***
-
 
 Kitaptaki tüm örnekler, **Jupyter Notebook veya Google Colab gibi araçlar kullanılarak çalıştırılabilir**. Ayrıca, GitHub üzerinden kitapta geçen kodları inceleyerek projeler üzerinde çalışabilirsiniz.  
 
