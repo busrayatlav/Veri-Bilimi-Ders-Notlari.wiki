@@ -12,11 +12,11 @@ MLOps, makine öğrenimi modellerinin yaşam döngüsünü yönetmek için kulla
 
 3. **İş birliği**: Veri bilimcileri, yazılım mühendisleri ve operasyon ekipleri arasında etkili iletişim ve işbirliğini kolaylaştırır.
 
-4. **Sürekli Entegrasyon ve Dağıtım (CI/CD) **: Modellerin sürekli olarak güncellenmesi ve dağıtılmasını sağlar.
+4. **Sürekli Entegrasyon ve Dağıtım (CI/CD)**: Modellerin sürekli olarak güncellenmesi ve dağıtılmasını sağlar.
 
 5. **Model Yönetimi**: Farklı model sürümlerinin yönetilmesi ve geri dönüş (rollback) imkanı sunar.
 
-###MLOps Yaşam Döngüsü Şeması
+### MLOps Yaşam Döngüsü Şeması
 
 MLOps yaşam döngüsü, makine öğrenimi modellerinin geliştirilmesi, dağıtımı ve yönetimi süreçlerini kapsar. Bu şemada, veri toplama, veri hazırlama, model eğitimi, model değerlendirme, model dağıtımı ve model izleme gibi aşamalar yer alır.
 
@@ -46,11 +46,10 @@ Model Deployment, eğitilmiş bir makine öğrenimi modelinin üretim ortamında
 Model dağıtım sürecini adım adım gösteren bir akış diyagramı.
 
 
-
 ![Model Deployment Flowchart](https://www.researchgate.net/publication/370309858/figure/fig2/AS:11431281153930407@1682611704552/Model-deployment-Flowchart-of-model-deployment.png)
 
 
-**MLOps ve Model Deployment İlişkisi
+**MLOps ve Model Deployment İlişkisi**
 
 MLOps, Model Deployment sürecini kapsayan daha geniş bir çerçevedir. MLOps, modelin dağıtımından sonraki süreçleri de (izleme, güncelleme, geri dönüş vb.) yönetirken, Model Deployment daha çok modelin üretim ortamına taşınmasına odaklanır. İkisi birlikte, makine öğrenimi modellerinin başarılı bir şekilde hayata geçirilmesini sağlar.
 
@@ -59,88 +58,90 @@ MLOps, Model Deployment sürecini kapsayan daha geniş bir çerçevedir. MLOps, 
 
 ## 3. Veri biliminde kariyer yolları nedir?
 
-** Veri Biliminde Kariyer Yolları
-
+**Veri Biliminde Kariyer Yolları**
+ 
 Veri biliminde farklı kariyer yolları vardır. Her bir rol, farklı beceriler ve görevler gerektirir. İşte en yaygın kariyer yolları:
 
-a) Veri Analisti
+### a) Veri Analisti
 
-Ne Yapar?: Verileri toplar, temizler ve analiz eder. Örneğin, bir mağazanın aylık satış raporunu hazırlar.
+**Ne Yapar?**: Verileri toplar, temizler ve analiz eder. Örneğin, bir mağazanın aylık satış raporunu hazırlar.
 
-Gereken Beceriler: Excel, SQL (veritabanı sorgulama), temel istatistik, veri görselleştirme (Tableau, Power BI).
+**Gereken Beceriler**: Excel, SQL (veritabanı sorgulama), temel istatistik, veri görselleştirme (Tableau, Power BI).
 
-Kimler İçin Uygun?: Verilerle çalışmayı seven, analitik düşünen kişiler.
+**Kimler İçin Uygun?**: Verilerle çalışmayı seven, analitik düşünen kişiler.
 
-b) Veri Bilimci
+### b) Veri Bilimci
 
-Ne Yapar?: Veri analistinin bir adım ötesine geçer. Verileri kullanarak tahmin modelleri oluşturur. Örneğin, bir banka müşterilerin kredi ödeme olasılığını tahmin edebilir.
+**Ne Yapar?**: Veri analistinin bir adım ötesine geçer. Verileri kullanarak tahmin modelleri oluşturur. Örneğin, bir banka müşterilerin kredi ödeme olasılığını tahmin edebilir.
 
-Gereken Beceriler: Python veya R programlama, makine öğrenimi, istatistik, veri madenciliği.
+**Gereken Beceriler**: Python veya R programlama, makine öğrenimi, istatistik, veri madenciliği.
 
-Kimler İçin Uygun?: Matematik ve programlama becerileri olan, problem çözmeyi seven kişiler.
+**Kimler İçin Uygun?**: Matematik ve programlama becerileri olan, problem çözmeyi seven kişiler.
 
-c) Veri Mühendisi
+### c) Veri Mühendisi
 
-Ne Yapar?: Veri bilimcilerin kullanacağı veri altyapısını kurar. Büyük verileri depolama, işleme ve aktarma sistemleri tasarlar.
+**Ne Yapar?**: Veri bilimcilerin kullanacağı veri altyapısını kurar. Büyük verileri depolama, işleme ve aktarma sistemleri tasarlar.
 
-Gereken Beceriler: SQL, NoSQL, Hadoop, Spark, bulut bilişim (AWS, Azure, GCP).
+**Gereken Beceriler**: SQL, NoSQL, Hadoop, Spark, bulut bilişim (AWS, Azure, GCP).
 
-Kimler İçin Uygun?: Yazılım mühendisliği becerileri olan, büyük ölçekli sistemlerle çalışmayı seven kişiler.
+**Kimler İçin Uygun?**: Yazılım mühendisliği becerileri olan, büyük ölçekli sistemlerle çalışmayı seven kişiler.
 
-d) Makine Öğrenimi Mühendisi
+### d) Makine Öğrenimi Mühendisi
 
-Ne Yapar?: Makine öğrenimi modelleri geliştirir ve bu modelleri üretim ortamında kullanılabilir hale getirir. Örneğin, bir yapay zeka asistanı geliştirir.
+**Ne Yapar?**: Makine öğrenimi modelleri geliştirir ve bu modelleri üretim ortamında kullanılabilir hale getirir. Örneğin, bir yapay zeka asistanı geliştirir.
 
-Gereken Beceriler: Python, TensorFlow, PyTorch, derin öğrenme, veri ön işleme.
+**Gereken Beceriler**: Python, TensorFlow, PyTorch, derin öğrenme, veri ön işleme.
 
-Kimler İçin Uygun?: Yapay zeka ve algoritmalarla ilgilenen, teknik becerileri yüksek kişiler.
+**Kimler İçin Uygun?**: Yapay zeka ve algoritmalarla ilgilenen, teknik becerileri yüksek kişiler.
 
-e) İş Zekası Uzmanı
+### e) İş Zekası Uzmanı
 
-Ne Yapar?: Şirketlerin karar almasına yardımcı olacak raporlar ve panolar hazırlar. Örneğin, bir şirketin satış performansını görselleştirir.
+**Ne Yapar?**: Şirketlerin karar almasına yardımcı olacak raporlar ve panolar hazırlar. Örneğin, bir şirketin satış performansını görselleştirir.
 
-Gereken Beceriler: SQL, veri görselleştirme araçları (Tableau, Power BI), iş analitiği.
+**Gereken Beceriler**: SQL, veri görselleştirme araçları (Tableau, Power BI), iş analitiği.
 
-Kimler İçin Uygun?: Verileri görselleştirerek anlatmayı seven, iş dünyasına ilgi duyan kişiler.
+**Kimler İçin Uygun?**: Verileri görselleştirerek anlatmayı seven, iş dünyasına ilgi duyan kişiler.
 
-f) Veri Mimari
+### f) Veri Mimari
 
-Ne Yapar?: Şirketlerin veri sistemlerini tasarlar ve yönetir. Verilerin nasıl depolanacağı, işleneceği ve kullanılacağına karar verir.
+**Ne Yapar?**: Şirketlerin veri sistemlerini tasarlar ve yönetir. Verilerin nasıl depolanacağı, işleneceği ve kullanılacağına karar verir.
 
-Gereken Beceriler: Veri modelleme, bulut bilişim, büyük veri teknolojileri.
+**Gereken Beceriler**: Veri modelleme, bulut bilişim, büyük veri teknolojileri.
 
-Kimler İçin Uygun?: Sistem tasarımı ve yönetimi konusunda uzmanlaşmak isteyen kişiler.
+**Kimler İçin Uygun?**: Sistem tasarımı ve yönetimi konusunda uzmanlaşmak isteyen kişiler.
 
-**Veri Bilimi Kariyer Yolları Tablosu:
+
+## Veri Bilimi Kariyer Yolları Tablosu:
 
 Junior, Mid ve Senior seviyelerde veri bilimcilerin odaklanması gereken becerileri gösteren bir tablo:
 
-**Hangi Rol Size Uygun?
 
-Veri Analisti: Verilerle çalışmayı seven, temel analiz becerileri olan kişiler.
+## Hangi Rol Size Uygun?
 
-Veri Bilimci: Matematik, istatistik ve programlama becerileri olan, tahmin modelleri geliştirmek isteyen kişiler.
+**Veri Analisti**: Verilerle çalışmayı seven, temel analiz becerileri olan kişiler.
 
-Veri Mühendisi: Büyük veri sistemleri kurmak ve yönetmek isteyen, teknik becerileri yüksek kişiler.
+**Veri Bilimci**: Matematik, istatistik ve programlama becerileri olan, tahmin modelleri geliştirmek isteyen kişiler.
 
-Makine Öğrenimi Mühendisi: Yapay zeka ve algoritmalarla ilgilenen, teknik uzmanlık isteyen kişiler.
+**Veri Mühendisi**: Büyük veri sistemleri kurmak ve yönetmek isteyen, teknik becerileri yüksek kişiler.
 
-İş Zekası Uzmanı: Verileri görselleştirerek iş dünyasına katkıda bulunmak isteyen kişiler.
+**Makine Öğrenimi Mühendisi**: Yapay zeka ve algoritmalarla ilgilenen, teknik uzmanlık isteyen kişiler.
 
-Veri Mimari: Veri sistemlerini tasarlamak ve yönetmek isteyen, stratejik düşünen kişiler.
+**İş Zekası Uzmanı**: Verileri görselleştirerek iş dünyasına katkıda bulunmak isteyen kişiler.
+
+**Veri Mimari**: Veri sistemlerini tasarlamak ve yönetmek isteyen, stratejik düşünen kişiler.
 
 
-**Nasıl Başlayabilirsiniz?
+## Nasıl Başlayabilirsiniz?
 
-Temel Beceriler Öğrenin: Excel, SQL ve temel istatistik bilgisi edinin.
+**Temel Beceriler Öğrenin**: Excel, SQL ve temel istatistik bilgisi edinin.
 
-Programlama Öğrenin: Python veya R gibi dilleri öğrenmeye başlayın.
+**Programlama Öğrenin**: Python veya R gibi dilleri öğrenmeye başlayın.
 
-Online Kurslar Alın: Coursera, Udemy, edX gibi platformlarda veri bilimi kurslarına katılın.
+**Online Kurslar Alın**: Coursera, Udemy, edX gibi platformlarda veri bilimi kurslarına katılın.
 
-Projeler Yapın: Kendi projelerinizi geliştirerek pratik yapın (örneğin, bir veri seti üzerinde analiz yapın).
+**Projeler Yapın**: Kendi projelerinizi geliştirerek pratik yapın (örneğin, bir veri seti üzerinde analiz yapın).
 
-Sertifikalar Alın: Veri bilimi veya ilgili alanlarda sertifikalar alarak kendinizi geliştirin.
+**Sertifikalar Alın**: Veri bilimi veya ilgili alanlarda sertifikalar alarak kendinizi geliştirin.
 
 
 ## Veri biliminde kariyer yolları
@@ -219,7 +220,7 @@ Görüşme için uygun ve profesyonel kıyafetler seçin. Görüşme gününde z
 
 Veri bilimi alanında kariyer yapmak isteyenler için güçlü bir portföy oluşturmak ve bu portföyü GitHub üzerinde sergilemek, iş görüşmelerinde ve profesyonel dünyada öne çıkmanın etkili yollarından biridir.
 
-1. Veri Bilimi Portföyünün Önemi
+**1. Veri Bilimi Portföyünün Önemi**
 
 İş Görüşmelerinde Fark Yaratma: Portföy, işverenlere veri bilimi becerilerinizi ve projelerinizi gösterme fırsatı sunar.
 
@@ -227,7 +228,7 @@ Yeteneklerinizi Sergileme: Projelerinizdeki teknik becerileri, problem çözme y
 
 Kendi Öğrenme Sürecinizi İzleme: Portföy, kendi gelişiminizi takip etmenin ve ilerlemenizi gözlemlemenin harika bir yoludur.
 
-2. Veri Bilimi Portföyü Nasıl Oluşturulur
+**2. Veri Bilimi Portföyü Nasıl Oluşturulur**
 
 Projeler Seçimi: Portföyünüzde yer alacak projeleri seçerken dikkatli olun. Farklı veri setleri ve problemler üzerinde çalışarak çeşitliliği artırın. Örneğin, veri analizi, makine öğrenmesi, veri görselleştirme gibi farklı alanlarda projeler ekleyin.
 
@@ -237,7 +238,7 @@ Kod ve Dokümantasyon: Proje kodlarını ve dokümantasyonlarını düzenli ve a
 
 Görseller ve Sonuçlar: Projelerde elde edilen görselleri, grafikler ve sonuçları ekleyin. Bu, projenin ne işe yaradığını ve nasıl çalıştığını görsel olarak anlatmanıza yardımcı olur.
 
-3. GitHub Kullanımı
+**3. GitHub Kullanımı**
 
 GitHub Hesabı Oluşturma: Eğer bir GitHub hesabınız yoksa, GitHub üzerinde bir hesap oluşturun.
 
@@ -251,6 +252,6 @@ Versiyon Kontrolü: Git kullanarak kodlarınızın farklı versiyonlarını kont
 Açık Kaynak Katkıları: Diğer açık kaynak projelere katkıda bulunarak ve kendi projelerinizi açık kaynak olarak paylaşarak topluluğa destek olabilirsiniz.
 
 
-4. Portföyünüzü Tanıtma ve Paylaşma
+**4. Portföyünüzü Tanıtma ve Paylaşma**
 
 LinkedIn ve Kişisel Web Sitesi: GitHub portföyünüzü LinkedIn profilinizde ve varsa kişisel web sitenizde paylaşın. Bu, potansiyel işverenlerin ve meslektaşların projelerinize kolayca erişmesini sağlar.
