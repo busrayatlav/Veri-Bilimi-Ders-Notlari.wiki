@@ -22,7 +22,7 @@ MLOps yaşam döngüsü, makine öğrenimi modellerinin geliştirilmesi, dağıt
 
 MLOps süreçlerinin aşamalarını gösteren bir şema.
  
-https://www.researchgate.net/figure/MLOps-lifecycle-steps_fig2_350826406
+![MLOps Lifecycle](https://www.researchgate.net/profile/Gerard-Schouten/publication/350826406/figure/fig2/AS:1152714083966978@1651839862641/MLOps-lifecycle-steps.ppm)
 
 
 ## 2.Model Deployment (Model Dağıtımı) Nedir?
@@ -47,7 +47,7 @@ Model dağıtım sürecini adım adım gösteren bir akış diyagramı.
 
 
 
-https://www.researchgate.net/publication/370309858/figure/fig2/AS:11431281153930407@1682611704552/Model-deployment-Flowchart-of-model-deployment.png
+![Model Deployment Flowchart](https://www.researchgate.net/publication/370309858/figure/fig2/AS:11431281153930407@1682611704552/Model-deployment-Flowchart-of-model-deployment.png)
 
 
 **MLOps ve Model Deployment İlişkisi
