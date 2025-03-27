@@ -1,4 +1,4 @@
-# Veri Gizliliği
+# 10.1 Veri Gizliliği
 
 Veri gizliliği (veya bilgi gizliliği ya da veri koruma), verilerin erişimi, kullanımı ve toplanması ile veri sahibinin bu veriler üzerindeki yasal haklarını ifade eder. Bu kavram şunları kapsar:
 
@@ -18,7 +18,7 @@ Farklı kültürlerin gizliliğe verdikleri değer değişiklik gösterebilse de
 
 **Kaynak:** [ResearchGate](https://www.researchgate.net/publication/338331380_An_Ethical_Approach_to_Data_Privacy_Protection)
 
-# Veri Kümesi Yanlılığı
+# 10.2 Veri Kümesi Yanlılığı
 
 Veri kümesi yanlılığı, bir modeli eğitmek için kullanılan verilerin, modelin kullanılacağı gerçek dünya senaryolarını doğru bir şekilde temsil etmediği makine öğreniminde (ML) kritik bir sorundur. Bu tutarsızlık, eğitim sırasında iyi performans gösteren ancak gerçek dünya uygulamalarında kötü performans gösteren modellere yol açabilir. Önyargılı veri kümeleri sonuçları çarpıtarak özellikle sağlık, finans ve ceza adaleti gibi hassas alanlarda yanlış tahminlere ve potansiyel olarak zararlı sonuçlara yol açabilir. Adil, doğru ve güvenilir yapay zeka sistemleri geliştirmek için veri kümesi yanlılığının ele alınması çok önemlidir.
 
@@ -48,7 +48,7 @@ Veri kümesi yanlılığının belirlenmesi, veri toplama, etiketleme ve ön iş
 
 **Kaynak:** [Ultralytics](https://ultralytics.com/tr/glossary/dataset-bias)
 
-# Makine Öğreniminde Adalet
+# 10.3 Makine Öğreniminde Adalet
 
 Adaletin herkes için farklı tanımları vardır. Herkesin adaleti kendine göre haklıyken adil ve tarafsız kararlar almak her zaman mümkün olmuyor. Pek çok karmaşık problemi çözebilen ve duygusal zekaya sahip olan insan beyni, net kararlar vermede zorluk yaşarken, makine öğrenmesinde bununla karşılaşmak büyük bir sürpriz değil.
 Yapay Zeka başarılıdır ancak kötüye kullanılabilir. Makine Öğreniminin büyük ölçüde verilere dayandığından bahsettik. Yapay zekanın kesinlikle objektif olduğunu düşünmek yanıltıcı olacaktır. Algoritma yalnızca insanın öğrettiklerini öğrenmede objektiftir. Veriler insanlar tarafından sağlandığı için taraflı olabilir.
@@ -73,7 +73,8 @@ Verilerdeki homojenliğin çok yüksek olması da adaletsizliğin nedeni olabili
 
 KAYNAK: https://mervetatlidil.medium.com/makine-%C3%B6%C4%9Freniminde-adalet-fairness-in-machine-learning-cb805373aa71
 
-# Genel Veri Koruma Yönetmeliği, Yani GDPR Nedir?
+# 10.4 Genel Veri Koruma Yönetmeliği, Yani GDPR Nedir?
+
 Günümüzün dijital dünyasında, veri gizliliği ve güvenliği giderek daha fazla önem kazanmaktadır. Özellikle işletmeler için, müşteri verilerini korumak ve uygun bir şekilde işlemek, başarının anahtarı haline gelmiştir. Avrupa Birliği tarafından 2018 yılında yürürlüğe giren Genel Veri Koruma Tüzüğü (GDPR), işletmeler için büyük bir dönüm noktasıdır.
 GDPR, Avrupa Birliği (AB) ve Avrupa Ekonomik Alanı (AEA) içindeki tüm bireyler için veri koruma ve gizlilik ile ilgili AB mevzuatı olan Genel Veri Koruma Yönetmeliği anlamına gelir. GDPR, bireylere kişisel verilerinin kontrolünü geri vermeyi ve AB içindeki düzenlemeyi basitleştirmeyi amaçlamaktadır.
 GDPR, AB’de bulunan bireylerin kişisel verilerini işleyen tüm kuruluşlara, kuruluşun bulunduğu yere bakılmaksızın uygulanır. Ayrıca, AB dışında bulunan bireylerin kişisel verilerini işleyen kuruluşlara, AB sakinlerine mal veya hizmet sundukları veya AB sakinlerinin davranışlarını izledikleri takdirde uygulanır.
@@ -138,7 +139,7 @@ Saklamanın gerekli olması durumunda veri güvenliğinin sağlanması ilkesi: K
 
 KAYNAK: https://www.doxagon.com/blog/gdpr-kvkk/
 
-# Tanı İçin Büyük Tıbbi Veri Analitiği
+# 10.5 Tanı İçin Büyük Tıbbi Veri Analitiği
 Büyük tıbbi veri", erken hastalık tespiti ve sağlık risklerinin erken belirtilerini sağlamak amacıyla çok sayıda tıbbi/klinik verinin toplanması ve analiz edilmesi anlamına gelir. Tıbbi veriler, hastalık teşhisinde kullanılan ve tıbbi ilgiye sahip bir veri tabanını içerir. Büyük tıbbi veri analitiği, daha iyi tedavi politikalarının düzenlenmesi veya uygulanması, daha hızlı hastalık tespiti, genişletilmiş kişiselleştirilmiş ilaç tedavisi ve daha iyi sonuçlarla daha ucuz ve daha kapsamlı teşhis imkanı sunarak tıbbi bakımı reforme edebilir, bakıcıları, tıbbi cihaz/yazılım geliştiricilerini ve politika yapıcıları destekleyebilir. Büyük tıbbi veri, özellikle sağlık hizmetleri açısından hacim, çeşitlilik, hız ve doğruluk ile değer gibi özellikleri kapsar.
 
 ## Veri Yaşam Döngüsü
