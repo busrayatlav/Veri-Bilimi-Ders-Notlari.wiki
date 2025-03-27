@@ -109,7 +109,7 @@ GDPR, kuruluşların uyması gereken bir dizi temel hüküm içerir:
 - Veri koruma etki değerlendirmesi (DPIA) yapın: DPIA, bir veri işleme faaliyetinin bireylerin hak ve özgürlüklerine etkisini değerlendirme sürecidir. GDPR, belirli türde veri işleme faaliyetleri için bir DPIA yapılmasını gerektirir. Veri işleme faaliyetlerinizin kayıtlarını tutun. GDPR, kuruluşların veri işleme faaliyetlerinin kayıtlarını tutmasını gerektirir. Bu kayıtlar, veri işleme amacını, işlenen kişisel veri kategorilerini, kişisel veri alıcılarını ve kişisel verileri korumak için uygulanan güvenlik önlemlerini belgelemelidir.
 - Çalışanlarınıza veri koruma konusunda eğitim verin: GDPR ve uyumluluğuna ilişkin çalışanlarınızı eğitmek önemlidir. Bu eğitim, kuruluşun veri işleme faaliyetlerini, bireylerin haklarını ve kişisel verileri korumak için uygulanan güvenlik önlemlerini içermelidir.
 
-## Kişisel Verilerin Korunması Kanunu, KVKK Nedir?
+# 10.5 Kişisel Verilerin Korunması Kanunu, KVKK Nedir?
 Kişisel Verilerin Korunması Kanunu (KVKK), 2016 yılında Türkiye’de yürürlüğe giren bir kanundur. Bu kanun, kişisel verilerin korunmasını sağlamak ve kişilerin temel hak ve özgürlüklerini korumayı amaçlamaktadır.
 KVKK’ ya göre kişisel veri, “kimliği belirli veya belirlenebilir gerçek kişiye ilişkin her türlü bilgidir. Bu kapsamda, kişinin adı, soyadı, adresi, telefon numarası, e-posta adresi, doğum tarihi, fotoğrafı, kimlik numarası, banka hesap bilgileri, sağlık bilgileri, cinsel yönelimi, siyasi görüşü gibi bilgiler kişisel veri olarak kabul edilmektedir.
 
@@ -139,7 +139,7 @@ Saklamanın gerekli olması durumunda veri güvenliğinin sağlanması ilkesi: K
 
 KAYNAK: https://www.doxagon.com/blog/gdpr-kvkk/
 
-# 10.5 Tanı İçin Büyük Tıbbi Veri Analitiği
+# 10.6 Tanı İçin Büyük Tıbbi Veri Analitiği
 Büyük tıbbi veri", erken hastalık tespiti ve sağlık risklerinin erken belirtilerini sağlamak amacıyla çok sayıda tıbbi/klinik verinin toplanması ve analiz edilmesi anlamına gelir. Tıbbi veriler, hastalık teşhisinde kullanılan ve tıbbi ilgiye sahip bir veri tabanını içerir. Büyük tıbbi veri analitiği, daha iyi tedavi politikalarının düzenlenmesi veya uygulanması, daha hızlı hastalık tespiti, genişletilmiş kişiselleştirilmiş ilaç tedavisi ve daha iyi sonuçlarla daha ucuz ve daha kapsamlı teşhis imkanı sunarak tıbbi bakımı reforme edebilir, bakıcıları, tıbbi cihaz/yazılım geliştiricilerini ve politika yapıcıları destekleyebilir. Büyük tıbbi veri, özellikle sağlık hizmetleri açısından hacim, çeşitlilik, hız ve doğruluk ile değer gibi özellikleri kapsar.
 
 ## Veri Yaşam Döngüsü
