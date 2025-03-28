@@ -504,7 +504,86 @@ Pipeline sistemleri; ölçeklenebilirlik, izlenebilirlik ve sürdürülebilirlik
 
 
 ***
+# Veri Mühendisliği ve Veri Mühendisinin Görevleri
 
+**Veri Mühendisliği**: Veri mühendisliği, verilerin doğru bir şekilde toplanması, işlenmesi ve analiz için uygun hale getirilmesi sürecidir. Veri mühendisleri, veriyi hazırlamak, veri akışlarını (data pipelines) oluşturmak ve bu süreçleri otomatikleştirmekten sorumludur. Veri mühendisliği, büyük veri ekosistemini yönetmek, ETL (Extract, Transform, Load) işlemlerini gerçekleştirmek ve verilerin doğru bir şekilde akışını sağlamak için kritik bir alandır.
+
+![Screenshot 2025-03-28 180657](https://github.com/user-attachments/assets/926d756a-230d-4db2-a445-c6e663d8dd54)
+
+## Veri Mühendisinin Görevleri
+
+1. **Veri Akış Hatları (Pipelines) Oluşturma**: Veri mühendisleri, veri kaynaklarından alınan bilgiyi işlemek ve analiz için uygun hale getirecek veri boru hatlarını tasarlar. Bu boru hatları, verilerin kaynaktan hedef sisteme aktarılmasını, dönüştürülmesini ve yüklenmesini sağlar.
+    
+2. **Veri Altyapısını Tasarlamak**: Büyük veri kümelerinin işlenmesi ve depolanması için veritabanı altyapıları kurar ve bu sistemlerin verimli çalışmasını sağlamak için düzenlemeler yapar.
+    
+3. **Veri Temizliği ve Dönüşümü**: Verilerin analiz edilebilir hale gelmesi için temizlenmesi, doğruluğunun sağlanması ve uygun formatta dönüştürülmesi işlemlerini gerçekleştirir.
+    
+4. **ETL Süreçlerini Yönetmek**: Veri mühendisleri, verinin kaynağından hedef sisteme aktarılmasına, dönüştürülmesine ve yüklenmesine kadar olan tüm ETL süreçlerini yönetir ve optimize eder.
+    
+5. **Veri Depolama ve Yönetim**: Veri mühendisleri, verilerin güvenli bir şekilde saklanması ve yönetilmesi için veri ambarları, veri gölleri gibi farklı veri depolama çözümleri oluşturur.
+    
+6. **Veri Kalitesini İzleme**: Verilerin doğruluğunu ve güvenilirliğini sağlamak için veri kalitesini izler, hataları tespit eder ve düzeltir.
+    
+7. **Veri Güvenliği ve Yönetişimi**: Veri mühendisleri, veri güvenliğini sağlamak ve düzenleyici gereksinimlere uygunluğu takip etmekle de sorumludur.
+    
+8. **Büyük Veri Teknolojileri Kullanımı**: Apache Hadoop, Apache Spark gibi büyük veri teknolojilerini kullanarak veri işleme süreçlerini hızlandırır ve optimize eder.
+    
+9. **Bulut Bilişim ve Dağıtık Sistemler**: Bulut platformları (AWS, Azure, GCP) üzerinde veri işleme ve depolama çözümleri geliştirir ve bu sistemleri ölçeklenebilir hale getirir.
+
+
+## Veri Mühendisliği İçin Gerekli Beceriler
+
+Bu bölüm, veri mühendisliği rolünde başarılı olmak için hangi teknik ve bilgi alanlarında yetkin olmanız gerektiğini listeler.
+
+*   **Programlama Dilleri**: Python, SQL, Java ve Scala gibi dillerde yeterlilik.
+    
+*   **Veri Tabanı Yönetimi**: Hem ilişkisel (SQL) hem de ilişkisel olmayan (NoSQL) veritabanları hakkında derinlemesine bilgi.
+    
+*   **Büyük Veri Araçları**: Hadoop, Apache Spark, Kafka gibi büyük veri teknolojilerinin kullanımı.
+    
+*   **ETL Araçları**: Veri entegrasyonu ve dönüştürme için Talend, Informatica, Apache Nifi gibi araçların kullanımı.
+    
+*   **Veri Depolama ve Yönetimi**: Veri ambarları ve veri gölleri oluşturma ve yönetme bilgisi.
+    
+*   **Bulut Platformları**: AWS, Azure, GCP gibi bulut platformlarında veri çözümleri geliştirme becerisi.
+    
+*   **Veri Güvenliği ve Yönetişim**: Veri güvenliğini sağlama, düzenleyici gereksinimlere uyum sağlama.
+    
+*   **Yazılım ve Sistem Tasarımı**: Yazılım mühendisliği bilgisi ve ölçeklenebilir sistemler tasarlama becerisi.
+
+---
+
+<img width="1238" alt="screen-shot-2019-06-20-at-16 09 34" src="https://github.com/user-attachments/assets/a17f9c8e-7646-4505-b0d1-4b22258fb2a4" />
+
+## Veri Mühendisi Olmak İçin Yol Haritası
+
+Bu bölüm, veri mühendisliği kariyerine başlamak ve ilerlemek için adım adım takip edilmesi gereken bir plan sunar.
+
+1.  **Temel Programlama ve Veri Bilgisi Edinmek**: İlk olarak Python, SQL, Java ve Scala gibi dillerde temel bilgileri öğrenmek. Ayrıca, veri entegrasyonu ve ETL süreçleri hakkında bilgi edinmek.
+    
+2.  **Büyük Veri Teknolojilerine Hakim Olmak**: Hadoop, Spark, Kafka gibi büyük veri teknolojileri üzerine deneyim kazanmak. Bu araçlar, veri mühendisliğinde yaygın olarak kullanılır.
+    
+3.  **Veri Tabanı ve Veri Depolama Çözümleri Öğrenmek**: İlişkisel ve NoSQL veritabanlarına hakim olmak. Ayrıca veri ambarları, veri gölleri gibi depolama çözümleri hakkında bilgi sahibi olmak.
+    
+4.  **Bulut Bilişim Becerileri Kazanmak**: Bulut servis sağlayıcılarını (AWS, GCP, Azure) öğrenmek ve veri işleme süreçlerini bulut platformlarında yönetebilmek.
+    
+5.  **İletişim ve Takım Çalışması**: Veri mühendislerinin, diğer ekiplerle (veri bilimcileri, veri analistleri) işbirliği yaparak veri çözümleri geliştirmesi gerekir. Bu nedenle güçlü iletişim becerileri geliştirilmelidir.
+
+## Veri Mühendisi ve Veri Bilimcisi Arasındaki Farklar
+![Screenshot 2025-03-28 180540](https://github.com/user-attachments/assets/54daab7b-717c-4d02-b60e-cdbc647b26a6)
+
+- **Veri Mühendisleri**: Veriyi toplayan, işleyen ve depolayan altyapıyı kurar. Veri hatları (pipelines) oluşturur ve verileri işlenebilir hale getirir.
+    
+- **Veri Bilimcileri**: Temizlenmiş veriler üzerinde analiz yapar, modeller oluşturur ve karar verme süreçlerini yönlendirir.
+
+Veri mühendisleri, veri bilimcilerinin ihtiyaç duyduğu temiz ve düzenlenmiş veriyi sağlamak için çalışırken, veri bilimciler bu veriyi kullanarak iş zekası elde eder ve modelleme yapar.
+
+## 
+![Screenshot 2025-03-28 180711](https://github.com/user-attachments/assets/7e063800-0d61-424c-b743-945ae5ee7e0d)
+
+Veri mühendisliği, veri yönetimi, işlenmesi ve analize uygun hale getirilmesinin arkasındaki kritik süreçleri yöneten bir alandır. Bu rol, veri bilimcilerinin ve analistlerinin ihtiyaç duyduğu kaliteli veriyi sağlamak için büyük bir öneme sahiptir. Veri mühendisliği becerileri, günümüzün hızla büyüyen ve çeşitlenen veri ortamlarında kariyer yapmak isteyenler için geleceğin en değerli becerilerinden biridir.
+
+***
 
 Büyük veri sistemleri artık yalnızca teknoloji devlerinin değil, her ölçekteki kurumun stratejik başarısı için kritik bir role sahiptir. Yapılandırılmış ve yapılandırılmamış verilerin bir arada değerlendirildiği hibrit yapılarda; doğru veri tabanı seçimi, esnek ve ölçeklenebilir veri gölü sistemleri, yüksek performanslı dağıtık işlem motorları ve modüler pipeline mimarileri başarıyı doğrudan etkileyen unsurlar haline gelmiştir.
 
