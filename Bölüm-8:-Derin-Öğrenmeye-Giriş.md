@@ -709,7 +709,7 @@ Yapay sinir ağları öğrenme ile ilgili algoritmalara göre üç başlıkta gr
 
 
 ## 3. Destekleyici Öğrenme  
-<p>Öğrenme aşamasında sistemin her verdiği çıktıya dışarıdan iyi-kötü gibi iki değere göre değerlendirme yapılır. Sistemin en uygun çıktıyı bulmasına destek verilir.</p>
+Öğrenme aşamasında sistemin her verdiği çıktıya dışarıdan iyi-kötü gibi iki değere göre değerlendirme yapılır. Sistemin en uygun çıktıyı bulmasına destek verilir.
 
 ---
 
@@ -720,14 +720,14 @@ Yapay sinir ağları öğrenme zamanına göre iki başlıkta gruplandırılır:
 Yapay sinir ağı modeli kullanılmadan önce eğitilir. Öğrenme süreci tamamlandıktan sonra kullanıma açılır. Kullanım esnasında çalışma sistemine müdahale edilmez.
 
 ## 2. Dinamik Öğrenme  
-<p>Yapay sinir ağı modeli kullanım esnasında da öğrenme sürecinin devam ettiği modellerdir.</p>
+Yapay sinir ağı modeli kullanım esnasında da öğrenme sürecinin devam ettiği modellerdir.
 
 ---
 
 # Neural Networks: Yapay Zekanın Beyni
-<P>Neural Networks (Sinir Ağları), yapay zeka ve makine öğrenmesinin temel yapı taşlarından biridir. İnsan beyninin işleyişinden ilham alınarak tasarlanan bu yapılar, karmaşık problemlerin çözümünde ve veri işleme süreçlerinde kullanılır. Özellikle günümüzün yapay zeka devriminde, sinir ağları, **derin öğrenme (Deep Learning)**, **üretici yapay zeka (Generative AI)** ve diğer birçok modelin temelini oluşturur.
+Neural Networks (Sinir Ağları), yapay zeka ve makine öğrenmesinin temel yapı taşlarından biridir. İnsan beyninin işleyişinden ilham alınarak tasarlanan bu yapılar, karmaşık problemlerin çözümünde ve veri işleme süreçlerinde kullanılır. Özellikle günümüzün yapay zeka devriminde, sinir ağları, **derin öğrenme (Deep Learning)**, **üretici yapay zeka (Generative AI)** ve diğer birçok modelin temelini oluşturur.
 Neural networks, insan beynindeki sinir hücrelerinden esinlenerek tasarlanmış bir yapıdır. İnsan beyninde milyarlarca **nöron**, birbirleriyle **sinapslar** aracılığıyla etkileşimde bulunur ve bilgi iletir. Benzer şekilde, bir yapay sinir ağı da bir dizi **"yapay nöron"** veya **"katman"** aracılığıyla bilgiyi işler.
-Bu ağlar, veri girdilerini alır, bu verileri işler ve sonunda bir çıktı üretir. **Neural networks**, öğrenme sürecinde **ağırlıklar ve bağlanma kuvvetlerini optimize ederek** girdilere dayalı sonuçlar üretir. Bu ağlar özellikle **büyük veri setleri** ile eğitildiğinde, karmaşık ilişkileri ve örüntüleri öğrenme yeteneğine sahiptir.</p>
+Bu ağlar, veri girdilerini alır, bu verileri işler ve sonunda bir çıktı üretir. **Neural networks**, öğrenme sürecinde **ağırlıklar ve bağlanma kuvvetlerini optimize ederek** girdilere dayalı sonuçlar üretir. Bu ağlar özellikle **büyük veri setleri** ile eğitildiğinde, karmaşık ilişkileri ve örüntüleri öğrenme yeteneğine sahiptir.
 
 ---
 
@@ -741,8 +741,8 @@ Bu katman, modele giren verileri alır. Örneğin, bir resim sınıflandırma pr
 Giriş katmanından alınan veriler, bir veya daha fazla **gizli katmandan** geçer. Bu katmanlar, verileri işleyip modelin öğrenmesi gereken özellikleri çıkarır. Daha derin sinir ağlarında (**Deep Neural Networks**), birçok gizli katman bulunur.
 
 ### 3. Çıkış Katmanı (Output Layer)  
-<p>Gizli katmanlardan gelen bilgiler, **çıkış katmanında** işlenir ve son karar burada verilir. Örneğin, bir görüntü tanıma sistemi bir resmin **"kedi"** veya **"köpek"** olduğunu çıkış katmanında belirler.
-Sinir ağları, **backpropagation** yöntemi ile öğrenir. Yani, modelin ürettiği hatalar **geri besleme** yoluyla ağırlıklara iletilir ve bu ağırlıklar güncellenir. Böylece model, zamanla daha doğru sonuçlar üretmeyi öğrenir.</p>
+Gizli katmanlardan gelen bilgiler, **çıkış katmanında** işlenir ve son karar burada verilir. Örneğin, bir görüntü tanıma sistemi bir resmin **"kedi"** veya **"köpek"** olduğunu çıkış katmanında belirler.
+Sinir ağları, **backpropagation** yöntemi ile öğrenir. Yani, modelin ürettiği hatalar **geri besleme** yoluyla ağırlıklara iletilir ve bu ağırlıklar güncellenir. Böylece model, zamanla daha doğru sonuçlar üretmeyi öğrenir.
 
 ---
 
