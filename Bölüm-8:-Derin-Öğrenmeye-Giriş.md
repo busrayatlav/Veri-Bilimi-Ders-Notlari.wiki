@@ -189,10 +189,10 @@ Burada:
 
 # 4. FNN'nin Temel Çalışma Mantığı (Feedforward neural network)
 
-1️. **Giriş Katmanı** → Veriler burada alınır.
-2. **Ağırlıkların (Weights) ve Bias'ın Çarpımı** → Giriş değerleri ağırlıklarla çarpılarak toplam hesaplanır.
-3️. **Aktivasyon Fonksiyonu** → Hesaplanan toplam, doğrusal olmayan bir aktivasyon fonksiyonundan geçirilir.
-4. **Çıktı Üretimi** → Son katmanda, sınıflandırma ya da regresyon sonucu alınır.  
+-  **Giriş Katmanı** → Veriler burada alınır.
+-  **Ağırlıkların (Weights) ve Bias'ın Çarpımı** → Giriş değerleri ağırlıklarla çarpılarak toplam hesaplanır.
+-  **Aktivasyon Fonksiyonu** → Hesaplanan toplam, doğrusal olmayan bir aktivasyon fonksiyonundan geçirilir.
+-  **Çıktı Üretimi** → Son katmanda, sınıflandırma ya da regresyon sonucu alınır.  
 
 Matematiksel olarak:  
 
