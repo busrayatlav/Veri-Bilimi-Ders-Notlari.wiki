@@ -504,9 +504,9 @@ Pipeline sistemleri; ölçeklenebilirlik, izlenebilirlik ve sürdürülebilirlik
 
 
 ***
-# Veri Mühendisliği ve Veri Mühendisinin Görevleri
+# Veri Mühendisliği
 
-**Veri Mühendisliği**: Veri mühendisliği, verilerin doğru bir şekilde toplanması, işlenmesi ve analiz için uygun hale getirilmesi sürecidir. Veri mühendisleri, veriyi hazırlamak, veri akışlarını (data pipelines) oluşturmak ve bu süreçleri otomatikleştirmekten sorumludur. Veri mühendisliği, büyük veri ekosistemini yönetmek, ETL (Extract, Transform, Load) işlemlerini gerçekleştirmek ve verilerin doğru bir şekilde akışını sağlamak için kritik bir alandır.
+Veri mühendisliği, verilerin doğru bir şekilde toplanması, işlenmesi ve analiz için uygun hale getirilmesi sürecidir. Veri mühendisleri, veriyi hazırlamak, veri akışlarını (data pipelines) oluşturmak ve bu süreçleri otomatikleştirmekten sorumludur. Veri mühendisliği, büyük veri ekosistemini yönetmek, ETL (Extract, Transform, Load) işlemlerini gerçekleştirmek ve verilerin doğru bir şekilde akışını sağlamak için kritik bir alandır.
 
 ![Screenshot 2025-03-28 180657](https://github.com/user-attachments/assets/926d756a-230d-4db2-a445-c6e663d8dd54)
 
@@ -530,6 +530,7 @@ Pipeline sistemleri; ölçeklenebilirlik, izlenebilirlik ve sürdürülebilirlik
     
 9. **Bulut Bilişim ve Dağıtık Sistemler**: Bulut platformları (AWS, Azure, GCP) üzerinde veri işleme ve depolama çözümleri geliştirir ve bu sistemleri ölçeklenebilir hale getirir.
 
+<img width="1238" alt="screen-shot-2019-06-20-at-16 09 34" src="https://github.com/user-attachments/assets/a17f9c8e-7646-4505-b0d1-4b22258fb2a4" />
 
 ## Veri Mühendisliği İçin Gerekli Beceriler
 
@@ -553,8 +554,6 @@ Bu bölüm, veri mühendisliği rolünde başarılı olmak için hangi teknik ve
 
 ---
 
-<img width="1238" alt="screen-shot-2019-06-20-at-16 09 34" src="https://github.com/user-attachments/assets/a17f9c8e-7646-4505-b0d1-4b22258fb2a4" />
-
 ## Veri Mühendisi Olmak İçin Yol Haritası
 
 Bu bölüm, veri mühendisliği kariyerine başlamak ve ilerlemek için adım adım takip edilmesi gereken bir plan sunar.
@@ -570,11 +569,12 @@ Bu bölüm, veri mühendisliği kariyerine başlamak ve ilerlemek için adım ad
 5.  **İletişim ve Takım Çalışması**: Veri mühendislerinin, diğer ekiplerle (veri bilimcileri, veri analistleri) işbirliği yaparak veri çözümleri geliştirmesi gerekir. Bu nedenle güçlü iletişim becerileri geliştirilmelidir.
 
 ## Veri Mühendisi ve Veri Bilimcisi Arasındaki Farklar
-![Screenshot 2025-03-28 180540](https://github.com/user-attachments/assets/54daab7b-717c-4d02-b60e-cdbc647b26a6)
 
 - **Veri Mühendisleri**: Veriyi toplayan, işleyen ve depolayan altyapıyı kurar. Veri hatları (pipelines) oluşturur ve verileri işlenebilir hale getirir.
     
 - **Veri Bilimcileri**: Temizlenmiş veriler üzerinde analiz yapar, modeller oluşturur ve karar verme süreçlerini yönlendirir.
+
+![Screenshot 2025-03-28 180540](https://github.com/user-attachments/assets/54daab7b-717c-4d02-b60e-cdbc647b26a6)
 
 Veri mühendisleri, veri bilimcilerinin ihtiyaç duyduğu temiz ve düzenlenmiş veriyi sağlamak için çalışırken, veri bilimciler bu veriyi kullanarak iş zekası elde eder ve modelleme yapar.
 
