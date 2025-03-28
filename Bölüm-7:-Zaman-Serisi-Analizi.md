@@ -48,7 +48,11 @@ ARIMA modeli, gelecekteki değerleri tahmin etmek için geçmiş değerleri kull
 Bir otoregresyon modelinde, ilgi duyulan değişkeni, o değişkenin geçmiş değerlerinin doğrusal bir kombinasyonunu kullanarak tahmin ederiz. Otoregresyon terimi, değişkenin kendisine karşı bir regresyonu olduğunu belirtir. Yani, hedef değişkenin gecikmeli değerlerini, gelecek için değerleri tahmin etmek üzere girdi değişkenlerimiz olarak kullanırız. 
 p mertebesindeki bir otoregresyon modeli şöyle görünecektir:
 
-                             m ~t~ = ~0~ + ~1~ m ~t-1~ + ~2~ m ~t-2~ + ~3~ m ~t-3~ +...+ ~p~ m ~t-p~
+                          
+$$
+m_t = \alpha_0 + \alpha_1 m_{t-1} + \alpha_2 m_{t-2} + \alpha_3 m_{t-3} + \dots + \alpha_p m_{t-p}
+$$
+
 
 
 Yukarıdaki denklemde, m\'nin şu anda gözlenen değeri, geçmiş p değerlerinin doğrusal bir fonksiyonudur. \[ 0, p\], eğitimden sonra belirlenen regresyon katsayılarıdır. p\'nin optimum değerlerini belirlemek için bazı standart yöntemler vardır ; bunlardan biri, Otokorelasyon ve Kısmi Otokorelasyon fonksiyon grafiklerini analiz etmektir. 
@@ -87,7 +91,11 @@ Hareketli ortalama modelleri,  gelecekteki değerleri tahmin etmek için regresy
 
 Hareketli ortalama modeli aşağıdaki denklemle gösterilebilir:
 
-                                m ~t~ = ~0~ + ~1~ e ~t-1~ + ~2~ e ~t-2~ + ~3~ e ~t-3~ +...+ ~q~ e ~t-q~
+$$
+m_t = \beta_0 + \beta_1 e_{t-1} + \beta_2 e_{t-2} + \beta_3 e_{t-3} + \dots + \beta_q e_{t-q}
+$$
+
+                              
 
 Buna MA(q) modeli denir . Yukarıdaki denklemde, e bir hata olarak adlandırılır ve model ile hedef değişken arasındaki rastgele kalıntı sapmalarını temsil eder. e yalnızca modele uydurulduktan sonra belirlenebildiğinden ve aynı zamanda bir parametre olduğundan bu durumda e gözlemlenemeyen bir parametredir . Bu nedenle, MA denklemini çözmek için OLS yerine Maksimum Olasılık Tahmini gibi yinelemeli teknikler kullanılır.
 
