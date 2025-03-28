@@ -500,8 +500,6 @@ ML projelerinde pipeline kullanımı, veri hazırlama ve model eğitimini tek bi
 
 Veri çerçevesi (DataFrame) kullanımı sayesinde işlemler vektörel olarak paralel yürütülür.
 
----
-
 Pipeline sistemleri; ölçeklenebilirlik, izlenebilirlik ve sürdürülebilirlik açısından modern veri projelerinde vazgeçilmezdir.
 
 
