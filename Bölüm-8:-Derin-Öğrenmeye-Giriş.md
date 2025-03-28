@@ -92,9 +92,6 @@ f(x) = {
 - Negatif değerleri sıfıra dönüştürerek ağın negatif yönlü öğrenmesini önler.  
 - Derin ağlarda **ölü nöron problemi (Dead Neuron Problem)** yaşanabilir.
 
-<p align="center">
-  <img src="relu.png" alt="ReLU Aktivasyon Fonksiyonu" width="400"/>
-</p>
 
 ---
 
@@ -612,7 +609,7 @@ Endüstriyel uygulamalar için: **TensorFlow** kullanılır. Büyük ölçekli p
 Araştırma ve akademik çalışmalar için: **PyTorch** tercih edilir. Daha dinamik ve esnek bir yapı sunar.  
 
 
-
+---
 
 
 # Derin Öğrenme (DL)  
@@ -624,7 +621,9 @@ Sinir ağları ve çok katmanlı yapılar kullanarak büyük veriyle karmaşık 
 - **Kullanım Alanı:** Temel sınıflandırma ve regresyon problemleri  
 - **Örnek:** Bankacılıkta kredi notu tahmini, satış tahmini  
 - **Amaç:** Basit yapay sinir katmanlarıyla doğrusal ve doğrusal olmayan problemleri çözmek  
+
 ---
+
 ### 2. Evrişimli Sinir Ağları (Convolutional Neural Networks - CNN)  
 CNN'ler özellikle görüntü işleme problemlerinde yaygın olarak kullanılır. Verilerin bölgesel özelliklerini çıkarmak için katmanlar arası *convolution* işlemi uygulanır.  
 - **Kullanım Alanı:** Görüntü işleme, nesne tespiti  
@@ -635,7 +634,9 @@ CNN'ler özellikle görüntü işleme problemlerinde yaygın olarak kullanılır
 - *Evrişim işlemi ve özellik haritaları:* Görüntülerden belirli özellikleri çıkarır.  
 - *Pooling katmanları:* Modelin hesaplama yükünü azaltır.  
 - *Klasik CNN mimarileri:* LeNet, AlexNet, VGG gibi modeller yaygın olarak kullanılır.  
+
 ---
+
 ### 3. Tekrarlayan Sinir Ağları (Recurrent Neural Networks - RNN)  
 RNN'ler ardışık veri işleme ve zaman serileri tahmini gibi problemlerde kullanılır.  
 - **Kullanım Alanı:** Sıralı verilerde (zaman serisi analizi, metin ve konuşma verisi)  
@@ -645,7 +646,9 @@ RNN'ler ardışık veri işleme ve zaman serileri tahmini gibi problemlerde kull
 **Özel RNN Türleri:**  
 - *Bidirectional RNNs:* Giriş verilerini hem ileri hem de geri yönlerde işleyerek daha kapsamlı analiz yapar.  
 - *Sequence Modeling:* Sıralı verileri kullanarak tahminleme yapar.  
+
 ---
+
 ### 4. Uzun Kısa Süreli Bellek (Long Short-Term Memory - LSTM)  
 - **Kullanım Alanı:** Uzun sekanslı verilerde daha etkili bellek yönetimi  
 - **Örnek:** Konuşma tanıma, metin oluşturma, hisse senedi tahmini  
@@ -653,19 +656,25 @@ RNN'ler ardışık veri işleme ve zaman serileri tahmini gibi problemlerde kull
 - **LSTM’in Özelliği:** Bellek hücreleri sayesinde bilgileri uzun süre saklayabilir.  
 **LSTM ile ilişkili model:**  
 - *GRU (Gated Recurrent Unit):* LSTM’e benzer ancak daha sade bir yapıya sahiptir, daha hızlı çalışır.  
+
 ---
+
 ### 5. Destekleyici Sinir Ağları (Generative Adversarial Networks - GANs)  
 - **Kullanım Alanı:** Yeni veri üretimi (*data augmentation*)  
 - **Örnek:** Sahte görüntü üretimi (*deepfake*), yeni ürün tasarımı, müzik veya metin oluşturma  
 - **Amaç:** Gerçekçi veri örnekleri üretmek (örneğin sahte resimler, müzikler, videolar)  
 - **GAN’ların Özelliği:** *Generator* ve *discriminator* ağları arasında rekabet oluşturarak yüksek kaliteli veri üretir.  
+
 ---
+
 ### 6. Otoenkoderler (Autoencoders)  
 - **Kullanım Alanı:** Boyut indirgeme, veri sıkıştırma, gürültü azaltma  
 - **Örnek:** Görüntü sıkıştırma, ses filtreleme, özellik çıkarımı  
 - **Amaç:** Girdiyi sıkıştırılmış bir biçimde kodlamak ve yeniden oluşturmak  
 - **Otoenkoderlerin Özelliği:** Anomali tespiti gibi alanlarda kullanılır.  
+
 ---
+
 ### 7. Transformer Modelleri  
 - **Kullanım Alanı:** Doğal dil işleme ve sekans verisi işleme  
 - **Örnek:** ChatGPT, dil çeviri sistemleri, metin tamamlama  
@@ -674,6 +683,7 @@ RNN'ler ardışık veri işleme ve zaman serileri tahmini gibi problemlerde kull
 **Transformer Bileşenleri:**  
 - *Attention Mechanism:* Veriler arasındaki ilişkileri daha iyi anlamak için kullanılır.  
 - *Few-shot & Zero-shot Learning:* Az veriyle veya hiç örnek olmadan tahmin yapabilme yeteneği sağlar.  
+
 ---
 
 ## Algoritmaların Kullanım Amaçlarına Göre Örnekler  
@@ -685,6 +695,7 @@ RNN'ler ardışık veri işleme ve zaman serileri tahmini gibi problemlerde kull
 | **GAN**       | Veri üretimi                 | Sanat eserleri oluşturma, deepfake videolar |
 | **Otoenkoder**| Veri sıkıştırma ve anomali tespiti | Gürültülü görüntülerin filtrelenmesi  |
 | **Transformer** | Doğal dil işleme           | Çeviri sistemleri, metin tahmini (GPT modelleri) |
+
 ---
 
 # Öğrenme Algoritmalarına Göre Yapay Sinir Ağları
@@ -698,7 +709,8 @@ Yapay sinir ağları öğrenme ile ilgili algoritmalara göre üç başlıkta gr
 
 
 ## 3. Destekleyici Öğrenme  
-Öğrenme aşamasında sistemin her verdiği çıktıya dışarıdan **iyi-kötü** gibi iki değere göre değerlendirme yapılır. Sistemin en uygun çıktıyı bulmasına destek verilir.
+<p>Öğrenme aşamasında sistemin her verdiği çıktıya dışarıdan iyi-kötü gibi iki değere göre değerlendirme yapılır. Sistemin en uygun çıktıyı bulmasına destek verilir.</p>
+
 ---
 
 # Öğrenme Zamanına Göre Yapay Sinir Ağları
@@ -708,13 +720,15 @@ Yapay sinir ağları öğrenme zamanına göre iki başlıkta gruplandırılır:
 Yapay sinir ağı modeli kullanılmadan önce eğitilir. Öğrenme süreci tamamlandıktan sonra kullanıma açılır. Kullanım esnasında çalışma sistemine müdahale edilmez.
 
 ## 2. Dinamik Öğrenme  
-Yapay sinir ağı modeli kullanım esnasında da öğrenme sürecinin devam ettiği modellerdir.
+<p>Yapay sinir ağı modeli kullanım esnasında da öğrenme sürecinin devam ettiği modellerdir.</p>
+
 ---
 
 # Neural Networks: Yapay Zekanın Beyni
-Neural Networks (Sinir Ağları), yapay zeka ve makine öğrenmesinin temel yapı taşlarından biridir. İnsan beyninin işleyişinden ilham alınarak tasarlanan bu yapılar, karmaşık problemlerin çözümünde ve veri işleme süreçlerinde kullanılır. Özellikle günümüzün yapay zeka devriminde, sinir ağları, **derin öğrenme (Deep Learning)**, **üretici yapay zeka (Generative AI)** ve diğer birçok modelin temelini oluşturur.
+<P>Neural Networks (Sinir Ağları), yapay zeka ve makine öğrenmesinin temel yapı taşlarından biridir. İnsan beyninin işleyişinden ilham alınarak tasarlanan bu yapılar, karmaşık problemlerin çözümünde ve veri işleme süreçlerinde kullanılır. Özellikle günümüzün yapay zeka devriminde, sinir ağları, **derin öğrenme (Deep Learning)**, **üretici yapay zeka (Generative AI)** ve diğer birçok modelin temelini oluşturur.
 Neural networks, insan beynindeki sinir hücrelerinden esinlenerek tasarlanmış bir yapıdır. İnsan beyninde milyarlarca **nöron**, birbirleriyle **sinapslar** aracılığıyla etkileşimde bulunur ve bilgi iletir. Benzer şekilde, bir yapay sinir ağı da bir dizi **"yapay nöron"** veya **"katman"** aracılığıyla bilgiyi işler.
-Bu ağlar, veri girdilerini alır, bu verileri işler ve sonunda bir çıktı üretir. **Neural networks**, öğrenme sürecinde **ağırlıklar ve bağlanma kuvvetlerini optimize ederek** girdilere dayalı sonuçlar üretir. Bu ağlar özellikle **büyük veri setleri** ile eğitildiğinde, karmaşık ilişkileri ve örüntüleri öğrenme yeteneğine sahiptir.
+Bu ağlar, veri girdilerini alır, bu verileri işler ve sonunda bir çıktı üretir. **Neural networks**, öğrenme sürecinde **ağırlıklar ve bağlanma kuvvetlerini optimize ederek** girdilere dayalı sonuçlar üretir. Bu ağlar özellikle **büyük veri setleri** ile eğitildiğinde, karmaşık ilişkileri ve örüntüleri öğrenme yeteneğine sahiptir.</p>
+
 ---
 
 # Neural Networks Nasıl Çalışır?
@@ -727,8 +741,9 @@ Bu katman, modele giren verileri alır. Örneğin, bir resim sınıflandırma pr
 Giriş katmanından alınan veriler, bir veya daha fazla **gizli katmandan** geçer. Bu katmanlar, verileri işleyip modelin öğrenmesi gereken özellikleri çıkarır. Daha derin sinir ağlarında (**Deep Neural Networks**), birçok gizli katman bulunur.
 
 ### 3. Çıkış Katmanı (Output Layer)  
-Gizli katmanlardan gelen bilgiler, **çıkış katmanında** işlenir ve son karar burada verilir. Örneğin, bir görüntü tanıma sistemi bir resmin **"kedi"** veya **"köpek"** olduğunu çıkış katmanında belirler.
-Sinir ağları, **backpropagation** yöntemi ile öğrenir. Yani, modelin ürettiği hatalar **geri besleme** yoluyla ağırlıklara iletilir ve bu ağırlıklar güncellenir. Böylece model, zamanla daha doğru sonuçlar üretmeyi öğrenir.
+<p>Gizli katmanlardan gelen bilgiler, **çıkış katmanında** işlenir ve son karar burada verilir. Örneğin, bir görüntü tanıma sistemi bir resmin **"kedi"** veya **"köpek"** olduğunu çıkış katmanında belirler.
+Sinir ağları, **backpropagation** yöntemi ile öğrenir. Yani, modelin ürettiği hatalar **geri besleme** yoluyla ağırlıklara iletilir ve bu ağırlıklar güncellenir. Böylece model, zamanla daha doğru sonuçlar üretmeyi öğrenir.</p>
+
 ---
 
 # Derin Öğrenmenin Uygulama Alanları
@@ -740,7 +755,9 @@ Sinir ağları, **backpropagation** yöntemi ile öğrenir. Yani, modelin ürett
 - **Semantic Segmentation (Anlamsal Segmentasyon):**  
   - Her piksele belirli bir **sınıf etiketi** atayan bir tekniktir.  
   - Görüntülerdeki nesneleri daha ayrıntılı analiz etmek için kullanılır.
+
 ---
+
 ### 2. Doğal Dil İşleme (Natural Language Processing - NLP)
 - **Metin Sınıflandırma ve Duygu Analizi:**  
   - Metinlerin belirli **kategorilere** ayrılmasıdır.  
@@ -748,7 +765,9 @@ Sinir ağları, **backpropagation** yöntemi ile öğrenir. Yani, modelin ürett
 - **Dil Modelleri ve Makine Çevirisi:**  
   - **Dil modelleri**, belirli bir dildeki metinleri analiz eder ve dilin kurallarını öğrenir.  
   - **Makine çevirisi**, bir dili diğerine otomatik olarak çevirmek için kullanılan yapay zeka sistemleridir (Örn: Google Translate).
+
 ---
+
 ### 3. Ses ve Konuşma İşleme (Speech Processing)
 - **Konuşma Tanıma (Speech Recognition) Temel Prensipleri:**  
   - **Ses Özelliklerinin Belirlenmesi:** Ses sinyallerinin analiz edilmesi ve özelliklerin çıkarılması.  
@@ -758,6 +777,7 @@ Sinir ağları, **backpropagation** yöntemi ile öğrenir. Yani, modelin ürett
   - Yapay yollarla ses üretme sürecidir.  
   - **Metinden Konuşmaya (TTS - Text-to-Speech)** sistemleri ile metinler sesli olarak okunabilir.  
   - Farklı ses türleri arasında **sinüs, üçgen ve kare dalgaları** yer alır.
+
 ---
 
 # Derin Öğrenmede Uygulamalar
@@ -768,13 +788,16 @@ Görüntü tanıma, bir nesneyi, kişiyi veya sahneyi tanımlamak için kullanı
 - **Yüz tanıma sistemleri** (FaceID, güvenlik sistemleri)
 - **Medikal görüntüleme** (X-ray, MRI analizleri)
 - **Otonom araçlarda nesne tespiti**
+
 ---
+
 ## Ses ve Konuşma İşleme
 Ses işleme, ses sinyallerinin analiz edilerek konuşma veya müzik gibi anlamlı verilere dönüştürülmesini içerir. **RNN, LSTM ve Transformer** tabanlı modeller bu alanda yaygın olarak kullanılır.
 ### Örnek Kullanım Alanları:
 - **Sesli asistanlar** (Siri, Google Assistant, Alexa)
 - **Otomatik altyazı oluşturma sistemleri**
 - **Duygu analizi** (konuşma tonuna dayalı duygu tespiti)
+
 ---
 
 ## Doğal Dil İşleme (NLP)
@@ -783,14 +806,18 @@ Ses işleme, ses sinyallerinin analiz edilerek konuşma veya müzik gibi anlaml�
 - **Chatbot ve sanal asistanlar**
 - **Otomatik metin özetleme ve çeviri sistemleri**
 - **Spam filtreleme ve duygu analizi**
+
 ---
+
 ## Otonom Araçlar ve Yapay Zeka
 Otonom araçlar, çevrelerini algılamak ve kararlar almak için derin öğrenme tekniklerinden yararlanır. **CNN, LIDAR verilerini işlerken, RNN ve Reinforcement Learning sürüş kararlarını optimize etmek için kullanılır.**
 ### Örnek Kullanım Alanları:
 - **Tesla, Waymo gibi otonom araç projeleri**
 - **Akıllı trafik yönetimi**
 - **Robotik teslimat sistemleri**
+
 ---
+
 # Model Değerlendirme ve Geliştirme
 
 ## Model Performans Ölçütleri (Precision, Recall, F1-Score)
@@ -799,13 +826,17 @@ Bir derin öğrenme modelinin başarısını ölçmek için kullanılan metrikle
 - **Recall (Duyarlılık)**: Modelin, gerçek pozitif örnekleri ne kadar doğru yakaladığını gösterir.
 - **F1-Score**: Precision ve Recall’ın dengeli bir ölçümüdür:  
   $$ F1 = 2 \times \frac{Precision \times Recall}{Precision + Recall} $$
+
 ---
+
 ## Hiperparametre Optimizasyonu
 Hiperparametreler, model eğitimi sırasında ayarlanması gereken parametrelerdir. En iyi değerleri belirlemek için:
 - **Grid Search**: Önceden belirlenen parametre kombinasyonlarını sistematik olarak dener.
 - **Random Search**: Parametreleri rastgele seçerek test eder.
 - **Bayesian Optimization**: Önceki testlerden öğrenerek daha iyi parametreler arar.
+
 ---
+
 ## Modelin Bulut veya Mobil Ortamlara Dağıtımı
 Modeli son kullanıcıya ulaştırmak için çeşitli yöntemler kullanılır:
 ### **Bulut Tabanlı Dağıtım**
