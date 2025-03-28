@@ -92,6 +92,9 @@ f(x) = {
 - Negatif değerleri sıfıra dönüştürerek ağın negatif yönlü öğrenmesini önler.  
 - Derin ağlarda **ölü nöron problemi (Dead Neuron Problem)** yaşanabilir.
 
+<p align="center">
+  <img src="https://github.com/csm34/DeepLearning/raw/main/relu.png" alt="ReLU Aktivasyon Fonksiyonu" width="400"/>
+</p>
 
 ---
 
@@ -111,7 +114,7 @@ Bu formül sayesinde:
 - **x değeri azaldıkça** çıktı **0’a yaklaşır**
 
 <p align="center">
-  <img src="sigmoid.png" alt="Sigmoid Aktivasyon Fonksiyonu" width="400"/>
+  <img src="https://github.com/csm34/DeepLearning/raw/main/sigmoid.png" alt="Sigmoid Aktivasyon Fonksiyonu" width="400"/>
 </p>
 
 ---
@@ -132,7 +135,7 @@ Bu formül sayesinde:
 - **x = 0** olduğunda, çıktı **0** olur
 
 <p align="center">
-  <img src="tanh.png" alt="Tanh Aktivasyon Fonksiyonu" width="400"/>
+  <img src="https://github.com/csm34/DeepLearning/raw/main/tanh.png" alt="Tanh Aktivasyon Fonksiyonu" width="400"/>
 </p>
 
 ---
@@ -378,7 +381,7 @@ Burada:
 ## Python ile Basit Backpropagation Örneği
 
 <p align="center">
-  <img src="back.png" alt="Backpropagation" width="400"/>
+  <img src="https://github.com/csm34/DeepLearning/raw/main/back.png" alt="Backpropagation" width="400"/>
 </p>
 
 ```python
