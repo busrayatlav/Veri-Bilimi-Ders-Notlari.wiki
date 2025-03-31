@@ -2,7 +2,7 @@
 
 Python; web uygulamaları, yazılım geliştirme, veri bilimi ve makine öğreniminde (ML) yaygın olarak kullanılan bir programlama dilidir. Geliştiriciler, etkili ve öğrenmesi kolay olduğu ve birçok farklı platformda çalıştırılabildiği için Python'ı kullanır. Python yazılımı ücretsiz olarak indirilebilir, her türlü sistemle iyi bir entegrasyon sağlar ve geliştirme hızını artırır.
 
-## Python, Adını Nereden Alıyor?
+## Python İsminin Kökeni
 
 Guido van Rossum, 1989’da Python’u geliştirirken Monty Python’un Monty Python’s Flying Circus adlı televizyon programının büyük bir hayranıydı. Dili oluştururken eğlenceli ve akılda kalıcı bir isim olmasını istediği için "Python" adını seçti.
 
@@ -18,7 +18,7 @@ Guido van Rossum, 1989’da Python’u geliştirirken Monty Python’un Monty Py
 
 ## Python’un Veri Bilimi İçin Önemi 
 
-1. Python, diğer programlama dillerine kıyasla insanların kullandığı dile daha yakındır.
+1. Python, doğal dile yakın sözdizimiyle öğrenmesi kolay bir dildir.
 
 2. Güçlü Kütüphaneler ve Araçlar: Python, veri bilimi alanında geniş bir kütüphane ve araç ekosistemine sahiptir. Pandas, NumPy, Matplotlib, Seaborn, Scikit-learn gibi kütüphaneler veri analizi, görselleştirme, modelleme ve makine öğrenimi gibi birçok konuda güçlü araçlar sunar.
 
@@ -74,7 +74,9 @@ NOT: Aşağıdaki sayfa görüntüsü, siz sayfayı görüntülediğinizde günc
 
 3. Kurulumu başarıyla tamamladıktan sonra, Python'un düzgün çalıştığını kontrol etmek için komut satırını (CMD, Terminal, PowerShell vb.) açın ve aşağıdaki komutu çalıştırın. Eğer kurulum başarılıysa ekranda Python sürüm numarası görüntülenecektir.
 
-python --version  veya   python3 --version
+`python --version  veya   python3 --version`
+
+
 
 ![image6](https://github.com/user-attachments/assets/2ea50d25-200c-4d02-87b1-c110a68f0052)
 
@@ -88,11 +90,11 @@ python --version  veya   python3 --version
 
 4. Python ile birlikte gelen paket yöneticisi(pip), Python paketlerini yönetmek için kullanılır. Kurulu olup olmadığını kontrol etmek için şu komutu çalıştırabilirsiniz: 
  
-pip --version
+`pip --version`
 
 Eğer pip yoksa şu komutla yükleyebilirsiniz:    
 
-python -m ensurepip --default-pip
+`python -m ensurepip --default-pip`
 
 Bundan sonra, pip install komutunu kullanarak istediğiniz Python kütüphanelerini yükleyebilirsiniz.
 
@@ -101,26 +103,27 @@ Bundan sonra, pip install komutunu kullanarak istediğiniz Python kütüphaneler
 
 Öncelikle sisteminizde Python'ın önceden kurulu olup olmadığını şu komutla kontrol edin: 
 
-python --version
+`python --version`
 
 Eğer Python kuruluysa, sürüm numarasını göreceksiniz. Eğer kurulu değilse, devam edin.
 
 ### Ubuntu veya Debian gibi dağıtımlar 
 
 1. Ubuntu veya Debian gibi dağıtımlar için terminal üzerinden Python'ı yüklemek oldukça basittir.
-Python 3'ün en güncel sürümünü yüklemek için aşağıdaki komutları kullanabilirsiniz.Komutları yazdıktan sonra sisteminizde kullandığınız şifreyi girin. Python'u indirme aşaması başlayacaktır.
+Python 3'ün en güncel sürümünü yüklemek için aşağıdaki komutları kullanabilirsiniz. Komutları yazdıktan sonra sisteminizde kullandığınız şifreyi girin. Python'u indirme aşaması başlayacaktır.
 
-sudo apt update
-sudo apt install python3
+`sudo apt update`
 
-(Aşağıdaki ekran görüntüsü Python yüklü olduğu zaman gerçekleşmektedir.Sizde bu görüntü farklılık gösterebilir.)
+`sudo apt install python3`
+
+(Aşağıdaki ekran görüntüsü Python yüklü olduğu zaman gerçekleşmektedir. Sizde bu görüntü farklılık gösterebilir.)
 
 ![image8](https://github.com/user-attachments/assets/7cc6bb68-73d3-4810-94be-c3c7cf9a8094)
 
 
 2. Python 3 için pip Yüklemek: pip Python paketlerini yönetmek için kullanılan bir araçtır. Python 3 ile birlikte yüklenmiş olmalıdır, ancak kontrol etmek için aşağıdaki komutu çalıştırabilirsiniz:
 
-sudo apt install python3-pip
+`sudo apt install python3-pip`
 
 
 
@@ -136,8 +139,9 @@ Böylece pip yükleme işlemi tamamlanır.
 
 3. Python ve pip kurulduktan sonra, artık Python paketlerini yüklemeye başlayabilir ve Python projelerinizi geliştirebilirsiniz. Örneğin, bir Python paketi yüklemek için:
 
-Terminale girin ve  pip3 install <paket_adi> şeklinde komutu çalıştırın.
-Örnek kullanım şekli: pip3 install pandas
+Terminale girin ve  `pip3 install <paket_adi> `şeklinde komutu çalıştırın.
+
+Örnek kullanım şekli: `pip3 install pandas`
 
 
 ### Fedora, CentOS veya Red Hat Tabanlı Dağıtımlar İçin Python Kurulumu
@@ -146,23 +150,23 @@ Terminale girin ve  pip3 install <paket_adi> şeklinde komutu çalıştırın.
 
 Python 3'ü Yüklemek İçin:   
    
-sudo dnf install python3
+`sudo dnf install python3`
 
 2. Python 3 için pip Yüklemek:
  
-sudo dnf install python3-pip
+`sudo dnf install python3-pip`
 
 ### Arch Linux Tabanlı Dağıtımlar İçin Python Kurulumu
 
 1. Python 3'ü Yüklemek İçin: 
 
-sudo pacman -S python
+`sudo pacman -S python`
 
 2. Python 3 için pip Yüklemek: 
 
 pip zaten yüklü olabilir, ancak yüklenmemişse şu komutla yükleyebilirsiniz:
 
-sudo pacman -S python-pip
+`sudo pacman -S python-pip`
 
 ### Python'ın Kaynak Kodundan Kurulumu
 
@@ -172,31 +176,34 @@ Python’ın en son sürümünü [python.org](https://www.python.org/downloads/)
 
 Terminalde:
 
-wget https://www.python.org/ftp/python/3.x.x/Python-3.x.x.tgz
+`wget https://www.python.org/ftp/python/3.x.x/Python-3.x.x.tgz`
 
-(x.x.x yazan kısımlara istenen sürüm numarası yazılarak girilir.)
+NOT: x.x.x yazan kısımlara istenen sürüm numarası yazılarak girilir.)
 
 2. Arşiv Dosyasını Çıkartın: 
 
-tar -xvzf Python-3.x.x.tgz
+`tar -xvzf Python-3.x.x.tgz`
 
 3. Python'ı Yapılandırın ve Kurun:
 
-cd Python-3.x.x
-./configure --enable-optimizations
-make
-sudo make altinstall
+`cd Python-3.x.x`
+
+`./configure --enable-optimizations`
+
+`make`
+
+`sudo make altinstall`
 
 altinstall komutunu kullanmak, sistemin varsayılan Python sürümünü etkilemeden Python'ın yeni bir sürümünü kurmanıza yardımcı olur.
 
 4. Kurulumdan sonra, Python sürümünü tekrar kontrol ederek başarılı bir şekilde kurulduğundan emin olun:
 
-python3 --version
+`python3 --version`
 
 5. Python ve pip kurulduktan sonra, artık Python paketlerini yüklemeye başlayabilir ve Python projelerinizi geliştirebilirsiniz. Örneğin, bir Python paketi yüklemek için:
 
-pip3 install <paket_adı>
-örnek: pip3 install pandas
+`pip3 install <paket_adı>`
+örnek: `pip3 install pandas`
 
 
 ## macOS İçin Kurulum :
@@ -210,7 +217,7 @@ macOS'ta Python 2.x ve Python 3.x genellikle önceden yüklü gelir, ancak Pytho
 
 1. Öncelikle terminali açarak Python 3'ün zaten yüklü olup olmadığını kontrol edebilirsiniz:
 
-python3 --version
+`python3 --version`
 
 Eğer yüklü değilse, aşağıdaki adımları takip ederek kurulum yapabilirsiniz.
 
@@ -220,35 +227,35 @@ Eğer yüklü değilse, aşağıdaki adımları takip ederek kurulum yapabilirsi
 
 3. Eğer Homebrew sisteminizde yüklü değilse, aşağıdaki komutla yükleyebilirsiniz:
 
-/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"
+`/bin/bash -c "$(curl -fsSL https://raw.githubusercontent.com/Homebrew/install/HEAD/install.sh)"`
 
 Kurulum tamamlandıktan sonra, Homebrew ile Python 3'ü yükleyebilirsiniz.
 
 4. Homebrew yüklendikten sonra, Python 3'ü yüklemek için şu komutu kullanın:
 
-brew install python
+`brew install python`
 
 5. Kurulum tamamlandıktan sonra Python 3'ün sürümünü kontrol edebilirsiniz:
 
-python3 --version
+`python3 --version`
 
 ### Python'ı Resmi Web Sitesinden İndirme ve Kurma
 
-1. ![Python'ın resmi web sitesi](https://www.python.org/downloads/) 'a gidin.
+1. [Python'ın resmi web sitesi](https://www.python.org/downloads/) 'a gidin.
 2. En son Python sürümünü seçin (macOS için uygun olan sürümü).
 3. "Download Python 3.x.x" butonuna tıklayın. Bu, .pkg uzantılı bir kurulum dosyası indirecektir.
 4. İndirilen .pkg dosyasını çalıştırarak Python'ı kurun.
 5. Kurulum tamamlandıktan sonra, Python'ı terminalde şu komutla kontrol edebilirsiniz:
 
-python3 --version
+`python3 --version`
 
 6. Python ile birlikte pip (Python paket yöneticisi) de otomatik olarak gelir. Ancak pip'i kontrol etmek isterseniz, terminale şu komutu yazabilirsiniz:
 
-pip3 --version
+`pip3 --version`
 
 7. Eğer pip yüklü değilse, şu komutla yükleyebilirsiniz:
 
-python3 -m ensurepip --upgrade
+``python3 -m ensurepip --upgrade``
 
 ###  Python Virtualenv (Sanal Ortam) Kurulumu
 
@@ -256,17 +263,17 @@ Python projelerinde farklı bağımlılıkları yönetmek için genellikle sanal
 
 1. virtualenv Paketini Yüklemek:
 
-pip3 install virtualenv
+`pip3 install virtualenv`
 
 2. Yeni Bir Sanal Ortam Oluşturmak İçin :
 
-python3 -m venv myenv
+`python3 -m venv myenv`
 
 Burada myenv sanal ortamın adı olacaktır.
 
 3. Sanal Ortamı Aktifleştirmek:
 
-source myenv/bin/activate
+`source myenv/bin/activate`
 
 Sanal ortam aktif olduktan sonra, bağımlılıkları buraya yükleyebilirsiniz.
 
@@ -280,7 +287,7 @@ Sanal ortam aktif olduktan sonra, bağımlılıkları buraya yükleyebilirsiniz.
 - CSV, Excel gibi formatları okuma
 - Veriyi temizleme ve düzenleme
 
-Kurulum: pip install pandas
+Kurulum: `pip install pandas`
 
 Pandas hakkında bilgi edinmek için: [Pandas Resmi Dokümantasyon](https://pandas.pydata.org/docs/)
 
@@ -290,7 +297,7 @@ Pandas hakkında bilgi edinmek için: [Pandas Resmi Dokümantasyon](https://pand
 - Matrisler üzerinde işlemler
 - Matematiksel ve bilimsel hesaplamalar
 
-Kurulum: pip install numpy
+Kurulum: `pip install numpy`
 
 NumPy hakkında bilgi edinmek için: [NumPy Resmi Dokümantasyon](https://numpy.org/doc/)
 
@@ -300,7 +307,7 @@ NumPy hakkında bilgi edinmek için: [NumPy Resmi Dokümantasyon](https://numpy.
 - Veri görselleştirme 
 - Grafik çizimi
 
-Kurulum: pip install matplotlib seaborn
+Kurulum: `pip install matplotlib seaborn`
 
 Matplotlib hakkında bilgi edinmek için: [Matplotlib Resmi Dokümantasyon](https://matplotlib.org/stable/users/index.html)
 
@@ -311,16 +318,16 @@ Seaborn hakkında bilgi edinmek için: [Seaborn Resmi Dokümantasyon](https://se
 
 - Makine öğrenmesi modelleri
 
-Kurulum: pip install scikit-learn
+Kurulum: `pip install scikit-learn`
 
 Scikit-learn hakkında bilgi edinmek için: [Scikit-learn Resmi Dokümantasyon](https://scikit-learn.org/stable/index.html)
 
 
 Örnek:
 
- from sklearn.linear_model import LinearRegression
+` from sklearn.linear_model import LinearRegression`
 
- model = LinearRegression()
+ `model = LinearRegression()`
 
 5. TensorFlow
 
@@ -329,7 +336,7 @@ Scikit-learn hakkında bilgi edinmek için: [Scikit-learn Resmi Dokümantasyon](
 - Büyük veri setleri ve üretim ortamları için optimize edilmiştir.
 - TPU (Tensor Processing Unit) desteği vardır.
 
-Kurulum: pip install tensorflow
+Kurulum: `pip install tensorflow`
 
 TensorFlow hakkında bilgi edinmek için: [TensorFlow Resmi Dokümantasyon](https://www.tensorflow.org/api_docs/python/tf#tensorflow)
 
@@ -339,7 +346,7 @@ TensorFlow hakkında bilgi edinmek için: [TensorFlow Resmi Dokümantasyon](http
 - Derin öğrenme ve yapay sinir ağları
 - GPU üzerinde hızlı hesaplama
 
-Kurulum: pip install torch torchvision
+Kurulum: `pip install torch torchvision`
 
 PyTorch hakkında bilgi edinmek için:  [PyTorch Resmi Dokümantasyon](https://pytorch.org/docs/stable/)
 
@@ -372,8 +379,8 @@ Jupyter Notebook; yerel bilgisayarda çalışan, kodu hücreler halinde yazmayı
 
 ### Jupyter Notebook'u kullanmak için:
 
-1. Kurulum için şu komutu çalıştırın:   pip install notebook
-2. Jupyter Notebook'u şu komutla başlatın:  jupyter notebook
+1. Kurulum için şu komutu çalıştırın:   `pip install notebook`
+2. Jupyter Notebook'u şu komutla başlatın:  `jupyter notebook`
 3. Bu adımların ardından tarayıcıda bir Jupyter Notebook sayfası açılacaktır.
 4. Açılan sayfada New -> Notebook seçeneğiyle yeni bir not defteri oluşturun.
 5. Hücre içine Python kodunu yazın ve Shift + Enter ile çalıştırın.
